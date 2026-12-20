@@ -10,6 +10,10 @@ Open With Download fixes that. Install it once, and **Download** appears in that
 
 **[⬇ Download the latest APK](https://github.com/fmarcano14/open-with-download/releases/latest)**
 
+<p align="center">
+  <img src="screenshots/open-with-download.png" width="360" alt="Download option highlighted in Android Open with dialog">
+</p>
+
 ---
 
 ## Why Open With Download
