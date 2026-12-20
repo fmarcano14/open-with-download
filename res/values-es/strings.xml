@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="saved_to_downloads">Guardado en Descargas: %1$s</string>
+    <string name="could_not_save">No se pudo guardar el archivo</string>
+    <string name="no_file_attached">No se recibió ningún archivo</string>
+</resources>

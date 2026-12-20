@@ -1,0 +1,10 @@
+*.jks
+*.keystore
+*.env
+build-tmp/
+*.apk
+*.idsig
+*.class
+.DS_Store
+SPEC.md
+agy-run*.log
